@@ -365,7 +365,7 @@
 			repositoryURL = "https://github.com/Dynamsoft/barcode-reader-spm";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 11.6.5000;
+				minimumVersion = 11.6.6000;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
